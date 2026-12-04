@@ -36,7 +36,7 @@ interests:
 # Education to show in About widget
 education:
   courses:
-    - course: PhD in Machine Learning and Blockchain Technology
+    - course: PhD in Machine Learning and Cybersecurity
       institution: Research Ireland Centre for Research Training in Machine Learning (ML-Labs), University College Dublin, Ireland.
       year: 2026
     - course: MSc in Financial Technology (FinTech) (Distinction)
