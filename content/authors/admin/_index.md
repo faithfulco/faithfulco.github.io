@@ -25,7 +25,7 @@ organizations:
     url: 
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research addresses two interrelated challenges: how AI can protect digital systems and how AI itself can be secured.
+bio: "My research addresses two interrelated challenges: how AI can protect digital systems and how AI itself can be secured."
 
 # Interests to show in About widget
 interests:
