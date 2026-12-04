@@ -1,9 +1,9 @@
 ---
 # Display name
-title: Faithful Chiagoziem OWNUEGBUCHE
+title: Faithful Chiagoziem Onwuegbuche
 
 # Name pronunciation (optional)
-# name_pronunciation: Faithful Chiagoziem OWNUEGBUCHE
+# name_pronunciation: Faithful Chiagoziem Onwuegbuche
 
 # Full name (for SEO)
 first_name: Faithful
@@ -17,15 +17,15 @@ status:
 superuser: true
 
 # Role/position/tagline
-role: PhD Candidate in Machine Learning and Blockchain Technology
+role: Agentic AI Security Researcher & Engineer
 
 # Organizations/Affiliations to show in About widget
 organizations:
-  - name: SFI Center for Research Training in Machine Learning (ML-Labs), University College Dublin.
-    url: https://www.ml-labs.ie/
+  - name: Workday
+    url: 
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research focuses on the intersection of machine learning and blockchain technology, particularly their applications in the fields of cybersecurity and finance.
+bio: My research addresses two interrelated challenges: how AI can protect digital systems and how AI itself can be secured.
 
 # Interests to show in About widget
 interests:
@@ -37,8 +37,8 @@ interests:
 education:
   courses:
     - course: PhD in Machine Learning and Blockchain Technology
-      institution: SFI Center for Research Training in Machine Learning (ML-LABS), University College Dublin, Ireland.
-      year: 2025
+      institution: Research Ireland Centre for Research Training in Machine Learning (ML-Labs), University College Dublin, Ireland.
+      year: 2026
     - course: MSc in Financial Technology (FinTech) (Distinction)
       institution: University of Stirling, Scotland, United Kingdom.
       year: 2020
