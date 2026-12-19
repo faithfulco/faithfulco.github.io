@@ -5,7 +5,7 @@ const root = __dirname, out = path.resolve(process.argv[2] || 'public');
 const read = f => fs.readFileSync(path.join(root,f), 'utf8');
 const write = (f, data) => {const target = path.join(out,f); fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,data);};
 const compact = f => JSON.stringify(JSON.parse(read(f)));
-const origin = 'https://faithfulco.github.io';
+const origin = 'https://faithfulo.com';
 const prefix = '/portfolio/';
 const assets = JSON.parse(read('assets.json'));
 for(const [id,asset] of Object.entries(assets)) {
