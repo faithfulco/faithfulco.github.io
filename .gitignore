@@ -1,10 +1,14 @@
-# IDEs
-.idea/
-
-# Hugo
-resources/
-public/
-jsconfig.json
+# Generated output and local preview files
+/public/
+/review/
+/seo-test/
+/preview.html
+# Credentials and local development files
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+*.pyc
+.DS_Store
 node_modules/
-go.sum
-.hugo_build.lock

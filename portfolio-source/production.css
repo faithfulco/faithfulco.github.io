@@ -1,0 +1,20 @@
+/* Production accessibility layer: keep the design, but reveal all content
+   when scripting is unavailable and preserve visible keyboard focus. */
+html:not(.enhanced) .reveal,
+html:not(.enhanced) .hero .rise {opacity:1;transform:none;animation:none}
+html:not(.enhanced) #themeBtn,
+html:not(.enhanced) #menuBtn,
+html:not(.enhanced) #contactForm,
+html:not(.enhanced) .gallery-controls,
+html:not(.enhanced) .copybtn,
+html:not(.enhanced) .filters {display:none}
+html:not(.enhanced) .gallery-card {pointer-events:none}
+:focus-visible {outline:2px solid var(--accent,#c04725);outline-offset:4px}
+.band :focus-visible,.site-footer :focus-visible,.index-menu :focus-visible{outline-color:var(--band-accent,#f07b4f)}
+[id^="experience-"],[id^="news-"],#research-supervision,#pubSearch,[id^="article-section-"]{scroll-margin-top:100px}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+/* A keyboard user must not tab into an invisible scroll-reveal element. */
+.reveal:focus-within{opacity:1;transform:none}
+@media(max-width:700px){.gallery-dot{flex-basis:44px;height:44px}.gallery-controls button:not(.gallery-dot){min-height:44px}}

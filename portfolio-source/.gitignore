@@ -1,0 +1,10 @@
+# Never commit local credentials or confidential review inputs.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/

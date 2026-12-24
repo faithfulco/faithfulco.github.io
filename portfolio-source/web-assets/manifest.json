@@ -1,0 +1,411 @@
+{
+  "assets": {
+    "logo-blockchainireland": {
+      "src": "logo-blockchainireland.webp",
+      "url": "https://www.blockchainireland.ie/wp-content/uploads/2023/11/cropped-blockchain-ireland-logo-green-1-32x32.png",
+      "width": 30,
+      "height": 30
+    },
+    "logo-aims": {
+      "src": "logo-aims.webp",
+      "url": "https://aims.ac.za/images/favicon_hu4287049027302083701.png",
+      "width": 96,
+      "height": 96
+    },
+    "logo-cimpa": {
+      "src": "logo-cimpa.webp",
+      "url": "https://www.cimpa.info/themes/custom/strato/favicon.ico",
+      "width": 48,
+      "height": 48
+    },
+    "logo-deep-learning-indaba": {
+      "src": "logo-deep-learning-indaba.webp",
+      "url": "https://deeplearningindaba.com/wp-content/uploads/2025/08/cropped-indaba-icon-grey-32x32.png",
+      "width": 29,
+      "height": 32
+    },
+    "logo-iaue": {
+      "src": "logo-iaue.webp",
+      "url": "https://iaue.edu.ng/wp-content/uploads/2023/11/cropped-Ignatus-log-1-90x90-1.png",
+      "width": 70,
+      "height": 79
+    },
+    "logo-workday": {
+      "src": "logo-workday.webp",
+      "url": "https://workday.scene7.com/is/image/workday/workday-logo-tm-primary-rgb?fmt=webp-alpha",
+      "width": 260,
+      "height": 124
+    },
+    "logo-researchireland": {
+      "src": "logo-researchireland.webp",
+      "url": "https://www.researchireland.ie/favicon.ico?favicon.5a839d87.ico",
+      "width": 32,
+      "height": 32
+    },
+    "logo-isaca": {
+      "src": "logo-isaca.webp",
+      "url": "https://www.isaca.org/favicon.ico",
+      "width": 48,
+      "height": 48
+    },
+    "logo-ics": {
+      "src": "logo-ics.webp",
+      "url": "https://ics.ie/wp-content/uploads/2026/08/SMALL-Square-ics-lockup-on-blue.png",
+      "width": 145,
+      "height": 145
+    },
+    "logo-acm": {
+      "src": "logo-acm.webp",
+      "url": "https://www.acm.org/catalog/favicon.ico?v=10",
+      "width": 16,
+      "height": 16
+    },
+    "logo-microsoft": {
+      "src": "logo-microsoft.webp",
+      "url": "https://www.microsoft.com/favicon.ico?v2",
+      "width": 128,
+      "height": 128
+    },
+    "logo-cifar": {
+      "src": "logo-cifar.webp",
+      "width": 122,
+      "height": 145,
+      "localSource": true
+    },
+    "logo-rit": {
+      "src": "logo-rit.webp",
+      "url": "https://www.rit.edu/sites/all/themes/uwbase/rit_bootstrap_2019/favicon/apple-touch-icon.png",
+      "width": 145,
+      "height": 145
+    },
+    "logo-rutgers": {
+      "src": "logo-rutgers.webp",
+      "url": "https://www.rutgers.edu/themes/custom/rutgers_edu/favicon.ico",
+      "width": 162,
+      "height": 145
+    },
+    "logo-oxml": {
+      "src": "logo-oxml.webp",
+      "url": "https://www.oxfordml.school/favicon.png",
+      "width": 146,
+      "height": 145
+    },
+    "logo-coursera": {
+      "src": "logo-coursera.webp",
+      "width": 145,
+      "height": 145,
+      "localSource": true
+    },
+    "logo-vanderbilt": {
+      "src": "logo-vanderbilt.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Vanderbilt_University_logo_transparent.svg",
+      "width": 201,
+      "height": 145
+    },
+    "logo-aware-ai": {
+      "src": "logo-aware-ai.webp",
+      "width": 142,
+      "height": 145,
+      "localSource": true
+    },
+    "logo-ibm": {
+      "src": "logo-ibm.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg",
+      "width": 260,
+      "height": 97
+    },
+    "logo-stirling": {
+      "src": "logo-stirling.webp",
+      "url": "https://pxl-v6-stiracuk.terminalfour.net/prod01/cdn/media/dist/css/images/logos/logo.svg",
+      "width": 260,
+      "height": 65
+    },
+    "logo-brighter": {
+      "src": "logo-brighter.webp",
+      "width": 227,
+      "height": 30,
+      "localSource": true
+    },
+    "logo-csc-uk": {
+      "src": "logo-csc-uk.webp",
+      "width": 167,
+      "height": 145,
+      "localSource": true
+    },
+    "logo-nci": {
+      "src": "logo-nci.webp",
+      "url": "User-supplied institutional logo",
+      "width": 480,
+      "height": 415
+    },
+    "logo-ieee": {
+      "src": "logo-ieee.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/IEEE_logo.svg",
+      "width": 257,
+      "height": 145
+    },
+    "logo-nysc": {
+      "src": "logo-nysc.webp",
+      "width": 115,
+      "height": 145,
+      "localSource": true
+    },
+    "logo-pau": {
+      "src": "logo-pau.webp",
+      "width": 155,
+      "height": 145,
+      "localSource": true
+    },
+    "logo-ml-labs": {
+      "src": "logo-ml-labs.webp",
+      "url": "User-supplied institutional logo",
+      "width": 480,
+      "height": 363
+    },
+    "logo-ucd": {
+      "src": "logo-ucd.webp",
+      "url": "User-supplied institutional logo",
+      "width": 330,
+      "height": 480
+    },
+    "logo-mastercard": {
+      "src": "logo-mastercard.webp",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Mastercard_2019_logo.svg",
+      "width": 235,
+      "height": 145
+    },
+    "project-fortress": {
+      "src": "project-fortress.webp",
+      "url": "https://commons.wikimedia.org/wiki/File:Front_of_server_racks_at_NERSC.jpg",
+      "width": 800,
+      "height": 531
+    },
+    "project-mlran": {
+      "src": "project-mlran.webp",
+      "url": "https://doi.org/10.1016/j.jnca.2026.104475",
+      "width": 1600,
+      "height": 658
+    },
+    "project-bitcoin": {
+      "src": "project-bitcoin.webp",
+      "width": 450,
+      "height": 600,
+      "localSource": true
+    },
+    "project-attaxml": {
+      "src": "project-attaxml.webp",
+      "url": "https://github.com/faithfulco/ATTAXML/blob/main/results/dt_xml_metrics_plot.png",
+      "width": 1600,
+      "height": 800
+    },
+    "talk-pixl": {
+      "src": "talk-pixl.webp",
+      "width": 150,
+      "height": 113,
+      "localSource": true
+    },
+    "talk-isaca24": {
+      "src": "talk-isaca24.webp",
+      "width": 150,
+      "height": 100,
+      "localSource": true
+    },
+    "talk-ksf": {
+      "src": "talk-ksf.webp",
+      "width": 150,
+      "height": 150,
+      "localSource": true
+    },
+    "talk-iaue": {
+      "src": "talk-iaue.webp",
+      "width": 150,
+      "height": 200,
+      "localSource": true
+    },
+    "talk-hentrosoft": {
+      "src": "talk-hentrosoft.webp",
+      "width": 150,
+      "height": 211,
+      "localSource": true
+    },
+    "talk-dcu": {
+      "src": "talk-dcu.webp",
+      "width": 150,
+      "height": 85,
+      "localSource": true
+    },
+    "talk-tedx": {
+      "src": "talk-tedx.webp",
+      "url": "https://i.ytimg.com/vi/WdUCwQlztzQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+    },
+    "talk-commonwealth": {
+      "src": "talk-commonwealth.webp",
+      "width": 150,
+      "height": 84,
+      "localSource": true
+    },
+    "talk-wimlds": {
+      "src": "talk-wimlds.webp",
+      "width": 150,
+      "height": 150,
+      "localSource": true
+    },
+    "talk-indaba": {
+      "src": "talk-indaba.webp",
+      "width": 150,
+      "height": 200,
+      "localSource": true
+    },
+    "photo-RIT2": {
+      "src": "photo-RIT2.webp",
+      "width": 346,
+      "height": 260,
+      "localSource": true
+    },
+    "catalogue-guide": {
+      "src": "catalogue-guide.webp",
+      "url": "https://doi.org/10.1016/j.jnca.2026.104475",
+      "width": 600,
+      "height": 480
+    },
+    "catalogue-mitre": {
+      "src": "catalogue-mitre.webp",
+      "url": "",
+      "width": 600,
+      "height": 480
+    },
+    "catalogue-image": {
+      "src": "catalogue-image.webp",
+      "url": "",
+      "width": 600,
+      "height": 480
+    },
+    "catalogue-supconran": {
+      "src": "catalogue-supconran.webp",
+      "url": "",
+      "width": 600,
+      "height": 480
+    },
+    "catalogue-evolution": {
+      "src": "catalogue-evolution.webp",
+      "url": "https://doi.org/10.1016/j.jnca.2026.104475",
+      "width": 900,
+      "height": 592
+    },
+    "catalogue-fairness": {
+      "src": "catalogue-fairness.webp",
+      "url": "",
+      "width": 600,
+      "height": 480
+    },
+    "catalogue-sentiment": {
+      "src": "catalogue-sentiment.webp",
+      "url": "",
+      "width": 600,
+      "height": 480
+    },
+    "catalogue-var": {
+      "src": "catalogue-var.webp",
+      "url": "",
+      "width": 600,
+      "height": 480
+    },
+    "article-cuckoo": {
+      "src": "article-cuckoo.webp",
+      "url": "",
+      "width": 960,
+      "height": 480
+    },
+    "article-ransomware-agents": {
+      "src": "article-ransomware-agents.webp",
+      "url": "",
+      "width": 960,
+      "height": 480
+    },
+    "article-collection": {
+      "src": "article-collection.webp",
+      "url": "",
+      "width": 960,
+      "height": 480
+    },
+    "article-guide": {
+      "src": "article-guide.webp",
+      "url": "",
+      "width": 960,
+      "height": 480
+    },
+    "article-parsers": {
+      "src": "article-parsers.webp",
+      "url": "",
+      "width": 960,
+      "height": 480
+    },
+    "project-fortress-concept": {
+      "src": "project-fortress-concept.webp",
+      "url": "",
+      "width": 960,
+      "height": 480
+    },
+    "article-agent-threats": {
+      "src": "article-agent-threats.webp",
+      "url": "",
+      "width": 960,
+      "height": 480
+    },
+    "article-mathematics": {
+      "src": "article-mathematics.webp",
+      "url": "",
+      "width": 960,
+      "height": 480
+    }
+  },
+  "portrait": {
+    "src": "portrait.webp",
+    "width": 966,
+    "height": 1400
+  },
+  "gallery": [
+    {
+      "file": "phd_grad.webp",
+      "title": "PhD graduation",
+      "caption": "Celebrating the completion of my PhD in Machine Learning and Cybersecurity at University College Dublin.",
+      "alt": "Faithful wearing UCD doctoral robes and holding his degree scroll",
+      "width": 934,
+      "height": 1400,
+      "news": "phd-graduation",
+      "src": "phd-grad.webp"
+    },
+    {
+      "file": "phd_grad2.webp",
+      "title": "A milestone at UCD",
+      "caption": "A portrait from graduation day at University College Dublin.",
+      "alt": "Faithful in doctoral robes adjusting his glasses at UCD",
+      "width": 934,
+      "height": 1400,
+      "news": "phd-graduation",
+      "src": "phd-grad2.webp"
+    },
+    {
+      "file": "with_liliana.webp",
+      "title": "With my PhD supervisor",
+      "caption": "With Associate Professor Liliana Pasquale, one of my PhD supervisors, on graduation day.",
+      "alt": "Faithful and Associate Professor Liliana Pasquale in academic robes",
+      "width": 934,
+      "height": 1400,
+      "news": "phd-graduation",
+      "src": "with-liliana.webp"
+    },
+    {
+      "file": "with_liliana2.webp",
+      "title": "Celebrating at UCD",
+      "caption": "Marking the occasion with Associate Professor Liliana Pasquale on the UCD campus.",
+      "alt": "Faithful and Associate Professor Liliana Pasquale standing in front of the UCD campus sign",
+      "width": 1400,
+      "height": 902,
+      "news": "phd-graduation",
+      "src": "with-liliana2.webp"
+    }
+  ]
+}
